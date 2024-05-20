@@ -71,4 +71,10 @@ be found in `all_examples` and the corresponding functions/classes are given in
 ## LAMMPS usage
 
 This code supplies .yace coupling_coefficient and potential files that may be
-ran in LAMMPS. More examples (especially for large lmax and rank) will follow soon.
+ran in LAMMPS. More examples may be found in the FitSNAP repo: https://github.com/FitSNAP/FitSNAP.
+
+# NOTES
+
+This version of the library is out of date, but a new version will be provided here or in the FitSNAP repo,
+https://github.com/FitSNAP/FitSNAP.
+
